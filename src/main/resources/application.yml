@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: temporal-workflow-engine
+
+server:
+  port: 8081
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, info
+  endpoint:
+    health:
+      show-details: when-authorized
+
+temporal:
+  target: localhost:7233
+  namespace: default
+  task-queue: my-task-queue
